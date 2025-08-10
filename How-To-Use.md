@@ -1,17 +1,4 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>How to Use Report_Buddy</title>
-  <style>
-    body { font-family: Arial, sans-serif; max-width: 800px; margin: 2em auto; padding: 0 1em; }
-    h1, h2 { color: #004080; }
-    ol { padding-left: 1.2em; }
-    nav a { margin-right: 1em; }
-    img { max-width: 100%; height: auto; border: 1px solid #ccc; margin: 1em 0; }
-  </style>
-</head>
+
 <body>
   <nav>
     <a href="/about/">About</a>
