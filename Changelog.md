@@ -1,4 +1,9 @@
 # Changelog
+- [Home](HOME) — Common questions answered
+- [FAQ](FAQ) — Common questions answered
+- [How To Use](How-To-Use) — Tutorial for new users
+- [Contributing](Contributing) — How to contribute to the project
+
 
 All notable changes to Report_Buddy will be documented here.
 
