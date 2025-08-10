@@ -22,7 +22,7 @@
   <!-- Optional: Add screenshots below -->
   <!--
   <h2>Screenshots</h2>
-  <img src="[/assets/main_page.jpeg](https://github.com/adlyons/Report_Buddy/blob/main/assets/main_screen.jpeg)" alt="Report_Buddy home page" />
+  <img src="https://github.com/adlyons/Report_Buddy/blob/main/assets/main_screen.jpeg" alt="Report_Buddy home page" />
   -->
 
 </body>
