@@ -1,17 +1,4 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>FAQ - Report_Buddy</title>
-  <style>
-    body { font-family: Arial, sans-serif; max-width: 800px; margin: 2em auto; padding: 0 1em; }
-    h1, h2 { color: #004080; }
-    details { margin-bottom: 1em; }
-    summary { font-weight: bold; cursor: pointer; }
-    nav a { margin-right: 1em; }
-  </style>
-</head>
+
 <body>
   <nav>
     <a href="/about/">About</a>
