@@ -1,4 +1,3 @@
-![alt](url)
 <body>
   <nav>
     <a href="https://github.com/adlyons/Report_Buddy/wiki/">Home</a>
