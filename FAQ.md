@@ -3,7 +3,7 @@
   <nav>
     <a href="/about/">About</a>
     <a href="/">Home</a>
-    <a href="[/how-to/](https://github.com/adlyons/Report_Buddy/wiki/How-To-Use)">How to Use</a>
+    <a href="https://github.com/adlyons/Report_Buddy/wiki/How-To-Use">How to Use</a>
     <a href="/contributing/">Contributing</a>
   </nav>
 
