@@ -1,10 +1,9 @@
 
 <body>
   <nav>
-    <a href="/about/">About</a>
-    <a href="/">Home</a>
-    <a href="/faq/">FAQ</a>
-    <a href="/contributing/">Contributing</a>
+    <a href="https://github.com/adlyons/Report_Buddy/wiki/">Home</a>
+    <a href="https://github.com/adlyons/Report_Buddy/wiki/faq/">FAQ</a>
+    <a href="https://github.com/adlyons/Report_Buddy/wiki/contributing/">Contributing</a>
   </nav>
 
   <h1>How to Use Report_Buddy</h1>
