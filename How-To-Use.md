@@ -12,8 +12,9 @@
     <li><strong>Open the app:</strong> Navigate to the Report_Buddy main page.</li>
     <li><strong>Enter your report details:</strong> Fill in the required fields such as event type, location, and description.</li>
     <li><strong>Preview your report:</strong> Review the information to make sure everything is accurate.</li>
-    <li><strong>Share on Twitter/X:</strong> Use the provided Twitter/X button to post your report publicly.</li>
-    <li><strong>Stay safe:</strong> Always prioritize your safety when reporting severe weather.</li>
+    <li><Snap your picture:</strong> Pictures provide a lot more detail that can be used to validate your report.</li>
+    <li><strong>Share on Twitter/X:</strong> Post your report and picture publicly with the formatted message.</li>
+    <li><strong>Stay safe:</strong> Always prioritize your safety when reporting severe weather! No report is worth your life or health!</li>
   </ol>
 
   <p><em>Tip:</em> For best compatibility, use modern browsers like Chrome or Firefox.</p>
@@ -21,7 +22,7 @@
   <!-- Optional: Add screenshots below -->
   <!--
   <h2>Screenshots</h2>
-  <img src="/assets/screenshots/homepage.png" alt="Report_Buddy homepage" />
+  <img src="/assets/main_page.jpeg" alt="Report_Buddy home page" />
   -->
 
 </body>
