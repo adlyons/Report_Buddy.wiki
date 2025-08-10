@@ -9,4 +9,4 @@ Welcome to the official Report_Buddy documentation!
 
 We welcome your contributions to improve this wiki.
 
-Hosted at reportbuddy.org
+Hosted at https://reportbuddy.org
