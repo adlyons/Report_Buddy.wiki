@@ -9,8 +9,8 @@
   <h1>How to Use Report_Buddy</h1>
 
   <ol>
-    <li><strong>Open the app:</strong> Navigate to the Report_Buddy main page.</li>
-    <li><strong>Enter your report details:</strong> Fill in the required fields such as event type, location, and description.</li>
+    <li><strong>Open the app:</strong> Navigate to the Report_Buddy main page. Allow location and camera access</li>
+    <li><strong>Select you report details:</strong> Fill in the required fields such as event type and magnitude (hail) Your location details will automatically be included..</li>
     <li><strong>Preview your report:</strong> Review the information to make sure everything is accurate.</li>
     <li><Snap your picture:</strong> Pictures provide a lot more detail that can be used to validate your report.</li>
     <li><strong>Share on Twitter/X:</strong> Post your report and picture publicly with the formatted message.</li>
