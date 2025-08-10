@@ -1,4 +1,4 @@
-
+![alt](url)
 <body>
   <nav>
     <a href="https://github.com/adlyons/Report_Buddy/wiki/">Home</a>
@@ -22,8 +22,11 @@
   <!-- Optional: Add screenshots below -->
   <!--
   <h2>Screenshots</h2>
-  <img src="https://github.com/adlyons/Report_Buddy/blob/main/assets/main_screen.jpeg" alt="Report_Buddy home page" />
   -->
+![main_screen](https://github.com/user-attachments/assets/1102ff1d-5a21-40e3-a0b2-cc06165c3140)
+![map_screen](https://github.com/user-attachments/assets/54443f22-2c44-490b-9355-ea9a63cba423)
+![report_screen](https://github.com/user-attachments/assets/1b326aa8-a02a-44f6-acfe-103350362460)
+![alt](url)
 
 </body>
 </html>
